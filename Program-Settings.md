@@ -67,5 +67,7 @@ _File -> Program Settings_
 **Custom Font**
 > Click the button with the font name to change what font you want to use inside the [[Raw Data View]]
 
+***
+
 ## Engine Specific Settings Tabs
 At the end of the tabs there will be settings tabs of all loaded [[Engines]].
