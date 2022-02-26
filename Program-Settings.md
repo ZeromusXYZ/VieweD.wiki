@@ -4,6 +4,8 @@ _File -> Program Settings_
 ## General
 ![image](https://user-images.githubusercontent.com/8280756/155842822-ea4f3e67-ee25-4d0d-8913-4384aba6d2a6.png)
 
+***
+
 ### Program Settings
 
 **Ask before creating a new project file** _(recommended on)_
@@ -28,6 +30,7 @@ _File -> Program Settings_
 **Also show hex data for strings**
 > Does what it says, if enabled will also show hex data for string in the [[Field Grid View]] for engines that support it.
 
+***
 
 ## Packet List
 ![image](https://user-images.githubusercontent.com/8280756/155843957-753b2962-38a4-40bc-afb5-ecf301d40a3c.png)
@@ -43,6 +46,8 @@ _File -> Program Settings_
 
 **Dark Mode Colors**
 > You can press this button to fill in a per-defined dark-mode color pallet. Do note that this only applies to the [[Packet List]], and not to the application itself (that would be handled by the OS instead)
+
+***
 
 ## Data Views
 ![image](https://user-images.githubusercontent.com/8280756/155844259-a649da77-9390-485d-8df6-51698a473e78.png)
