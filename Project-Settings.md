@@ -19,14 +19,13 @@ Has various entries. On the right there is a indicator if a file is actually pre
 ### Decryptor to use
 > If the current [[Engine|Engines]] supports or requires different decryption values, the will be a dropdown-list where you can select a different value.
 
-***
-
 ## Project Information
 
 ### Add Tags
 > You can add tags to the project by typing values in the textbox and pressing enter or pressing the _Add Tag_ button. The textbox supports auto-complete based on parsed values once the file has been opened, or predefined values in the engine if opening.
 > You can click on the tags to remove them from the list.
 
+***
 
 # Community Settings
 ![image](https://user-images.githubusercontent.com/8280756/155849614-7db8c60d-0e92-46f1-99dd-855d78726d68.png)
@@ -34,13 +33,21 @@ Has various entries. On the right there is a indicator if a file is actually pre
 ## Online Files
 
 ### Video URL
-
+> You can put the URL pointing to a online copy of the video file in this textbox. If it's a supported URL type, this will also enable the download button to download the video locally. This is handy if somebody has send you only the project file.
+> Currently supported as of this writing is YouTube, Google Drive and MEGA
 
 ### Capture Data URL
+> You can put the URL pointing to a online copy of a project archive _(see community settings below)_ in this textbox. If it's a supported URL type, this will also enable the download button to download the video locally. This is handy if somebody has send you only the project file.
+> Currently supported as of this writing is Google Drive and MEGA
 
 
 ## Actions
+Next to the accolade next to the Create and Extract Archive buttons, this will show the current project archive file
 
 ### Create Archive
+> If not archive is found, you can use this button to create a 7-zip file of the current project, excluding the video file(s). It will compress the entire project folder, and open Windows Explorer to that location when it's done.
 
 ### Extract Archive
+> If you are opening a project without valid extracted log files, you can use this button to extract all files related to the project if a valid project archive is found.
+
+_Note: The **Upload to YouTube** and **Upload Logs** functions are currently not implemented yet._
