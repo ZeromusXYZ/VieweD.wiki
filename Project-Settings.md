@@ -50,6 +50,9 @@ Next to the accolade next to the Create and Extract Archive buttons, this will s
 ### Extract Archive
 > If you are opening a project without valid extracted log files, you can use this button to extract all files related to the project if a valid project archive is found.
 
+
+_Note: The **Upload to YouTube** and **Upload Logs** functions are currently not implemented yet._
+
 ***
 
 ## Open / Save
@@ -57,6 +60,3 @@ Next to the accolade next to the Create and Extract Archive buttons, this will s
 
 ## Copy Summary
 > Pressing this button will copy a summary of the project to the clipboard. The used text format for this is ideal to paste in places like [Discord](https://discord.com/).
-
-
-_Note: The **Upload to YouTube** and **Upload Logs** functions are currently not implemented yet._
