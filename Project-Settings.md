@@ -14,7 +14,7 @@ Has various entries. On the right there is a indicator if a file is actually pre
 > This show the location of the local video file that is used if present.
 
 ### Parse Rules File
-> This show which [[Rules File]] is current associated with the project. If the current [[Engine|Engines]] supports rules, you can click on the button with three dots on the right to open the Rules Select Dialog box to change this value.
+> This show which [[Rules File|Rules Files]] is current associated with the project. If the current [[Engine|Engines]] supports rules, you can click on the button with three dots on the right to open the Rules Select Dialog box to change this value.
 
 ### Decryptor to use
 > If the current [[Engine|Engines]] supports or requires different decryption values, the will be a dropdown-list where you can select a different value.
