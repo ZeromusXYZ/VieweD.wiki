@@ -16,3 +16,7 @@ This is simply the name used by the parser for this entry. In rules-based-engine
 
 ### Data
 This is the output result of a parse by the engine. How it's show depends on the engine itself, but it searchable as a string if you have pre-parsing enabled in the settings.
+
+***
+
+Clicking on any of the entries will highlight all fields and data that is related to the selected field. The [[Raw Data View]] will also update accordingly. If you didn't select a data entry, but rather a operation or comment, it will highlight all other operations and comments instead, as well as possibly the header data.
