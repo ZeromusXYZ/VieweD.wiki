@@ -2,8 +2,8 @@
 
 **General program help**
 - [[Program Settings]]
-- [[Opening files]]
-- [[Project settings]]
+- [[Opening Files]]
+- [[Project Settings]]
 - [[Search]]
 - [[Filter]]
 - [[Extra Tools]]
