@@ -1,0 +1,1 @@
+This is the name for the plugins that make it possible to decode raw file data in a readable form for VieweD
