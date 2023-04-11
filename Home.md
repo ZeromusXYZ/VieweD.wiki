@@ -4,10 +4,7 @@
 - [[Program Settings]]
 - [[Opening Files]]
 - [[Project Settings]]
-- [[Search]]
-- [[Filter]]
-- [[Extra Tools]]
-- [[About]]
-
-**Engine Specific help**
-- [[FFXI Engine]]
+- [[General Navigation]]
+- [[Search]] and [[Filter]]
+- [[Tools]]
+- [[Links]]
