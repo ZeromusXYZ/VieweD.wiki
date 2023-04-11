@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/8280756/155848419-5beec9f0-6b12-4b41-b212-933e8de4080d.png)
+![image](https://user-images.githubusercontent.com/8280756/231160430-1b5b634e-5bcc-43ba-8291-be280c6bd1b9.png)
 
 ## The List
 This list on the left shows the parsed packet data by entries. The are color-coded as defined in [[Program Settings]].
@@ -11,7 +11,7 @@ Each line shows the following
 * Name of the packet if it's defined, otherwise it will show **???**
 
 ## Popup Menu
-![image](https://user-images.githubusercontent.com/8280756/155848679-343398e3-df0a-4582-852a-f7d571ddeea4.png)
+![image](https://user-images.githubusercontent.com/8280756/231160527-9e52b178-a207-4c00-a98f-a53b9da19f8a.png)
 
 When you right-click on a packet entry of the list, you will get a popup-menu allowing you to do various actions related to the currently selected packet.
 
@@ -32,6 +32,3 @@ When you right-click on a packet entry of the list, you will get a popup-menu al
 
 ### Edit packet parser
 > Click this to edit the current PacketId's parsing rules for this [[engine|Engines]]
-
-### Export packet
-> Exports this packet's raw data to a file. Opens a file save dialog.
