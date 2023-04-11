@@ -2,38 +2,27 @@
 _File -> Program Settings_
 
 ## General
-![image](https://user-images.githubusercontent.com/8280756/155842822-ea4f3e67-ee25-4d0d-8913-4384aba6d2a6.png)
+![image](https://user-images.githubusercontent.com/8280756/231149712-62b0b196-c9dd-4603-a662-d373053919d6.png)
 
 ***
-
-### Program Settings
-
-**Ask before creating a new project file** _(recommended on)_
-> If checked, the program will ask before creating a new project file when it wants to save project data after opening a non-project log file. When not checked, it will always create a project file near the opened log file.
-
-**Pre-Parse loaded packet data** _(recommended on)_
-> When enabled, you will be able to search by whatever string is in the [[Field Grid View]]. This will slow loading, and use more memory, but will greatly help with data analysis.
-
-**Allow parser to show more debugging information** _(recommended off)_
-> When enabled, will show VERY detailed info in the [[Field Grid View]] about what the parsers are doing while analyzing data. This will also output to debug console if you are running from within a debugger. This setting is only useful for debugging complex rule files.
 
 ### Video Linking Settings
 
 **Auto-open video window on load** _(recommended off or local files only)_
-> This does exactly what it says. If there is a video linked in a opened project, it will auto-open the video window. Possible extra open options are to only do this for local files, or also for streamed files
+> This does exactly what it says. If there is a video linked in a opened project, it will auto-open the video window when you open the project.
 
 ### Miscellaneous Settings
 
-**Use External Text Editor for editing parser files** _(recommended off)_
-> When enabled, this will launch a external plain text editor when editing non-rule-based parse files.
-
-**Also show hex data for strings**
+**Also show hex data for strings** _(recommended off)_
 > Does what it says, if enabled will also show hex data for string in the [[Field Grid View]] for engines that support it.
+
+**Default Credits Name**
+> Here you can enter a custom name to be used when you are creating new [[Packet Rule]] data. If you leave this field blank, your current logged in usesrname of your PC will be used. You can still edit the Credits at a later point, this setting is just to help you fill it in more easy.
 
 ***
 
 ## Packet List
-![image](https://user-images.githubusercontent.com/8280756/155843957-753b2962-38a4-40bc-afb5-ecf301d40a3c.png)
+![image](https://user-images.githubusercontent.com/8280756/231151534-26189e81-4540-4a25-9344-e2b677382788.png)
 
 **Packet List Style**
 > In this grid you can click on the colored button to change the colors used in the [[Packet List]]. This should be pretty straightforward what color is used for what, except maybe the synced values. Synced is related to the packet sync value of packets, where packets with the same sync (send at the same time) will be marked together by a bar on the right side of the list.
@@ -50,7 +39,7 @@ _File -> Program Settings_
 ***
 
 ## Data Views
-![image](https://user-images.githubusercontent.com/8280756/155844259-a649da77-9390-485d-8df6-51698a473e78.png)
+![image](https://user-images.githubusercontent.com/8280756/231151645-5ea8b753-20c0-4dea-9a59-a2de8c47887f.png)
 
 ### Field Grid
 **Field Grid Colors**
@@ -66,8 +55,3 @@ _File -> Program Settings_
 
 **Custom Font**
 > Click the button with the font name to change what font you want to use inside the [[Raw Data View]]
-
-***
-
-## Engine Specific Settings Tabs
-At the end of the tabs there will be settings tabs of all loaded [[Engines]].
