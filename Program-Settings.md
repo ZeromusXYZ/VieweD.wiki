@@ -25,7 +25,7 @@ _File -> Program Settings_
 ![image](https://user-images.githubusercontent.com/8280756/231151534-26189e81-4540-4a25-9344-e2b677382788.png)
 
 **Packet List Style**
-> In this grid you can click on the colored button to change the colors used in the [[Packet List]]. This should be pretty straightforward what color is used for what, except maybe the synced values. Synced is related to the packet sync value of packets, where packets with the same sync (send at the same time) will be marked together by a bar on the right side of the list.
+> In this grid you can click on the colored button to change the colors used in the [[Packet List]]. This should be pretty straightforward what color is used for what, except maybe the synced values. Synced is related to the packet sync value of packets, where packets with the same sync (send at the same time) will be marked together by a bar on the right side of the list. Depending on the reader used, it might not be supported, and none of the packets will be linked.
 
 **Arrow Style**
 > Select which style of arrows you want to see in the [[Packet List]]. Plain text, colored arrows or transparent arrows. If you customized colors, you might want to use plain text or transparent arrows for a more pleasing look.
