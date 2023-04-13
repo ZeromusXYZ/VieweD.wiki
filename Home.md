@@ -12,5 +12,5 @@
 - [[Search]] and [[Filter]]
 - [[Links]]
 
-### Advanced program help**
+### Advanced program help
 - [[Tools]]
