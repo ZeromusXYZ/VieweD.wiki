@@ -1,7 +1,9 @@
 Here you can download the latest installer for VieweD.
 You can download from any of the below mirrors.
 
-## Links
+Version 1.0.0.1 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.0.0.1))
+
+## Installer Links
 **MEGA:**
 https://mega.nz/file/jvxilQAa#pV-wGClRMzLObbNC8URTYcrMB9Yp_-udsReES41OW0o
 
