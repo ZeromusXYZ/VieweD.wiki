@@ -1,9 +1,10 @@
 # Welcome to the VieweD wiki!
 
-You can find the latest version on the [[Downloads]] page.
+### Installation
+- You can find the latest version on the [[Downloads]] page.
+- Make sure you meet the [[Requirements]].
 
-**General program help**
-- [[Requirements]]
+### General program help
 - [[Program Settings]]
 - [[Opening Files]]
 - [[Project Settings]]
@@ -11,5 +12,5 @@ You can find the latest version on the [[Downloads]] page.
 - [[Search]] and [[Filter]]
 - [[Links]]
 
-**Advanced program help**
+### Advanced program help**
 - [[Tools]]
