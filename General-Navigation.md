@@ -26,7 +26,7 @@ You can right-click on a packet in the list to get a popup-menu with different o
 ![Packet List Popup Menu](https://user-images.githubusercontent.com/8280756/232200533-10500e43-8bf9-4695-8570-b82e9d59ef4e.png)
 
 The first item is simply a iteration of what you clicked on, the PacketID and name.
-The following 5 entries are quick [[filter|Search and Filters]] options. The last option on the list will open the [[Rules Editor]] that is attached to the selected packet. If no rule is attached yet, it will ask you if you want to create one for it. Note that this will only work on full project, and not on things imported from clipboard.
+The following 5 entries are quick [[filter|Filters]] options. The last option on the list will open the [[Rules Editor]] that is attached to the selected packet. If no rule is attached yet, it will ask you if you want to create one for it. Note that this will only work on full project, and not on things imported from clipboard.
 
 # Field Grid View
 Also called Field View, shows the results of the parsed data.
