@@ -9,7 +9,7 @@
 - [[Opening Files]]
 - [[Project Settings]]
 - [[General Navigation]]
-- [[Search]] and [[Filter]]
+- [[Search]] and [[Filters]]
 - [[Links]]
 
 ### Advanced program help
