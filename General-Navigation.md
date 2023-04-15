@@ -11,7 +11,7 @@ This list show a overview of all parsed packet data. Each line in the list repre
 The shown name and color gives you a quick idea what the data is about. By default the left facing green arrow indicates data that is incoming (from the capture's perspective), and the blue right facing arrows are for outgoing. The background color is the same by default. You can change these colors in the [[Program Settings]] if you want.
 
 ### Video Icon
-If there is a [[Video Link|video linked]] to the project, and the video window is open, it will also show a film-strip icon next to the direction arrows of the data that falls within the video's length.
+If there is a [[video linked|Video Link]] to the project, and the video window is open, it will also show a film-strip icon next to the direction arrows of the data that falls within the video's length.
 
 ### Sync Bar
 If the data you are viewing supports what we call a ``Sync ID``, then on the right you will also see a _black bar_ of which packets are grouped together.
