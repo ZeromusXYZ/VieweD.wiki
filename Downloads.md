@@ -1,19 +1,21 @@
 Here you can download the latest installer for VieweD.
 You can download from any of the below mirrors.
 
-Version 1.0.0.1 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.0.0.1))
+Version 1.0.2.0 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.0.2.0))
 
 ## Installer Links
 **MEGA:**
-https://mega.nz/file/jvxilQAa#pV-wGClRMzLObbNC8URTYcrMB9Yp_-udsReES41OW0o
+https://mega.nz/file/rngEQQYK#QAufEuC9SGq5rpQEj4tdr4A6fR_HKNE0-UnsHo_xFCM
 
-**Google Drive:** https://drive.google.com/file/d/1Gc47JYqMfKaZYVtWXIqEWNW6OLBKf76F/view?usp=sharing
+**Google Drive:**
+https://drive.google.com/file/d/1yzVuemev0BjumxxIIruyuucGDVyDmlG6/view?usp=sharing
 
-**Dropbox:** https://www.dropbox.com/s/j2i0rluqpsb4ubw/VieweD-Setup-2023-04-13.exe?dl=0
+**Dropbox:**
+https://www.dropbox.com/s/m4zftfz8bve8oxw/VieweD-Setup-2023-04-15.exe?dl=0
 
 ## Checksums
-SHA256: ``d64301c2b49f30311c897a314754a1cb34cf9754daba9fe7c1fc9bf3a92ecd28 *VieweD-Setup-2023-04-13.exe``
+SHA256: ``60c1b29183cf74e5546eea77d5c4c3963ba1dcc84138c93fb3907505419d2f3f *VieweD-Setup-2023-04-15.exe``
 
-MD5: ``9ee37a2619ba7bad0a2f905c30c358ca *VieweD-Setup-2023-04-13.exe``
+MD5: ``b234bf4fbf816a084be04e2e401e6ee2 *VieweD-Setup-2023-04-15.exe``
 
-SHA3_512: ``d158ca66daf476002ca7782adc7baf221bda546871fdb0fd75f2b1966abe7d0e322b4366c2920682fbe6681e872ff2657a390ccb8110c0b5b48fe3414ce949ef *VieweD-Setup-2023-04-13.exe``
+SHA3_512: ``4a04fc866eb0d0eebcb96f34a13c3f899da4e8afd75451cadec9132cd6cbe6f9a8af5ad7d40e9e833c797bbd5d395edcbe115cb7197061e3ecddeaa2460ff1da *VieweD-Setup-2023-04-15.exe``
