@@ -1,0 +1,1 @@
+This is the ability to link a video directly to a project file, in order to get a better grasp of what is happening at what time in the capture.
