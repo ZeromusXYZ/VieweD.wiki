@@ -17,10 +17,10 @@ Has a overview of the current project file, which data log file is used and what
 Has information about how to read the log file.
 
 ### Input reader format
-> This is the input reader that is used to convert the log file format into raw data that can be used by VieweD. This should normally be auto-detected, and can't be changed.
+> This is the [[input reader|Input Reader]] that is used to convert the log file format into raw data that can be used by VieweD. This should normally be auto-detected, and can't be changed.
 
 ### Parsing engine
-> This is the engine used to parsed the raw data created by the Input reader. 
+> This is the engine used to [[parsed|Input Parser]] the raw data created by the [[input reader|Input Reader]]. 
 
 ### Rules
 > This show which [[Rules File|Rules Files]] is current associated with the project. You can open this drop-down combo box to change which rules file you want to use. The one indicated with ``>>`` is the currently active one. Changing this will reparse the project. Depending on the engine used, it might be that not everything gets updated correctly until you fully close and re-open the project.
