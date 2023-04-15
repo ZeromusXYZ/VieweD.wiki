@@ -28,8 +28,17 @@ You can right-click on a packet in the list to get a popup-menu with different o
 The first item is simply a iteration of what you clicked on, the PacketID and name.
 The following 5 entries are quick [[filter|Filters]] options. The last option on the list will open the [[Rules Editor]] that is attached to the selected packet. If no rule is attached yet, it will ask you if you want to create one for it. Note that this will only work on full project, and not on things imported from clipboard.
 
-# Field Grid View
-Also called Field View, shows the results of the parsed data.
+# Field View
+## Parsed Data View
+Also called _Field Grid View_, shows the results of the parsed data. Each row corresponds to one entry of parsed data from the currently selected packet in the packet list. It shows the position within the packet where the data is located, the name of the parsed field, and it's data.
+When you click a row, it will also show it's selecting in the _Raw Data View_.
+You can also right-click the View to change it to show the _Local Vars_ from this packet parse result. Or show more debugging information on them.
+
+## Local Var View
+If you switch to this view, it will show the results of all internal variables used while parsing this packet. This can be useful for debugging when writing [[packet rules|Packet Rules]].
+
+## Show Debug Info
+If you click this from the popup menu it will show the Parsed Data View again, but will include debug information about every step of the parsing process. This includes results of functions, loops and similar things on top of the normal data.
 
 # Raw Data View
 
