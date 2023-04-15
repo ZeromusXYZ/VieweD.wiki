@@ -41,5 +41,7 @@ If you switch to this view, it will show the results of all internal variables u
 If you click this from the popup menu it will show the Parsed Data View again, but will include debug information about every step of the parsing process. This includes results of functions, loops and similar things on top of the normal data.
 
 # Raw Data View
+This view shows the raw data in a hexadecimal format. If you click inside the view to move the cursor, then on the right in the _Suggestios View_ it will try to show additional information on what it might be.
 
 # Suggestions View
+If you click on data in the _Raw Data View_ this ListBox will try to show some data related to the data you clicked. The suggestions will come from different normal type, and data from the [[lookup data tables|Lookup Data]]
