@@ -26,7 +26,8 @@ You can right-click on a packet in the list to get a popup-menu with different o
 ![Packet List Popup Menu](https://user-images.githubusercontent.com/8280756/232200533-10500e43-8bf9-4695-8570-b82e9d59ef4e.png)
 
 The first item is simply a iteration of what you clicked on, the PacketID and name.
-The following 5 entries are quick [[filter|Filters]] options. The last option on the list will open the [[Rules Editor]] that is attached to the selected packet. If no rule is attached yet, it will ask you if you want to create one for it. Note that this will only work on full project, and not on things imported from clipboard.
+The following 5 entries are quick [[filter|Filters]] options. If you hold shift while clicking one of the filter options, it will active the filter in highlight mode instead of a normal filter.
+The last option on the list will open the [[Rules Editor]] that is attached to the selected packet. If no rule is attached yet, it will ask you if you want to create one for it. Note that this will only work on full project, and not on things imported from clipboard.
 
 # Field View
 ## Parsed Data View
