@@ -9,7 +9,7 @@ _File -> Program Settings_
 ### Video Linking Settings
 
 **Auto-open video window on load** _(recommended off or local files only)_
-> This does exactly what it says. If there is a video linked in a opened project, it will auto-open the video window when you open the project.
+> This does exactly what it says. If there is a [[Video Link]] in a opened project, it will auto-open the video window when you open the project.
 
 ### Miscellaneous Settings
 
