@@ -1,0 +1,1 @@
+A input parser is the piece of code responsible for converting the data from the [[Input Reader]] into readable user data.
