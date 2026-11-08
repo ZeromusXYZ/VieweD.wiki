@@ -3,7 +3,7 @@ You can download from any of the below mirrors.
 
 ## Latest version
 
-Version 1.1.0.0 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.1.0.0))
+Version 1.1.0.0 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.1.0.0)) (.NET 10)
 
 Installer Links: 
 [MEGA](https://mega.nz/file/y6wEEbzK#72NcVKwYtoZm1EcYsbt9m58qnKNsli0t_WH9w6yJbko) - 
@@ -23,7 +23,7 @@ SHA3_512: ``d0f01e7a60fb96c40dfc90cc5fdd5e6cfbfc226aba9f6d8acfc6f31f0a164bf23348
 
 ## Previous versions
 
-Version 1.0.3.6 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.0.3.6))
+Version 1.0.3.6 ([source](https://github.com/ZeromusXYZ/VieweD/releases/tag/v1.0.3.6)) (.NET 8)
 
 Installer Links: 
 [MEGA](https://mega.nz/file/z2ZySBbT#OO_Pns6VH3sKtkJeYgSU8DviQLMNo68rwbX-S1oiAD0) - 
